@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3ZT63Y4JA5.com.aliyakupkarabulut.rezervy"],
+        "components": [
+          { "/": "/", "?": "?*", "comment": "Business links: /?efe-kuafor" }
+        ]
+      }
+    ]
+  }
+}
